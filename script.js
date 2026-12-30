@@ -1,6 +1,6 @@
 
 /* Menú lateral: resaltar la opción seleccionada */
-const links = document.querySelectorAll(".sidebar a");
+const links = document.querySelectorAll(".sidebar nav a");
 
 links.forEach(link => {
     link.addEventListener("click", () => {
